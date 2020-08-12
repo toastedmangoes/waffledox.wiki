@@ -150,7 +150,7 @@ These should sit level with your controller.
 2. Apply solder to the small metal pads on each side. Make sure it flows between the two metal contacts. 
 * It is common for these not to make a good connection, so if a key doesn't work when testing, this is the first thing I would check. 
 
-# Case & Switch Assembly 
+## Case & Switch Assembly 
 * The hard work is finished! Now to screw together your case and pop in your switches. Check for any bent pins on your switches before putting them in. 
 
 # Firmware 
@@ -163,7 +163,7 @@ Once that is set up, this command will compile & flash the firmware to your cont
 `make boardsource/microdox:cole:avrdude/dfu` 
 
 
-* Use `avrdude` for Pro Micro controller and `dfu` for Elite-C controllers. 
+* Use `avrdude` for Pro Micro controllers and `dfu` for Elite-C controllers. 
 
 ## Toolbox & Configurator (Good for Beginners)
 * This route will **not** enable OLED displays. 
