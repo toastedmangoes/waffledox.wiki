@@ -20,8 +20,8 @@
 | OLED Display | 2 | 
 | SK6812 Mini LED | 20 | 
 | [Controller & OLED Sockets](https://www.digikey.com/product-detail/en/mill-max-manufacturing-corp/315-43-164-41-003000/ED4764-64-ND/1212143) | 56 Positions | 
-| OLED Female-Female Sockets | 8 Positions | 
-| Mill-Max Pins for controller | 48 Pins |
+| [OLED Male-Male Sockets](https://www.digikey.com/product-detail/en/mill-max-manufacturing-corp/350-10-164-00-006000/ED6864-64-ND/357045) | 8 Positions | 
+| [Mill-Max Pins for controller](https://www.digikey.com/product-detail/en/mill-max-manufacturing-corp/3320-0-00-15-00-00-03-0/ED1134-ND/4147392) | 48 Pins |
 | Flux | Enough for LED's|  
 
 # Soldering
@@ -137,7 +137,7 @@ These should sit level with your controller.
 2. Keeping it as level as possible, solder the 4 pins, making sure they are all making a good connection and there are no bridges. 
 
 ### Socketed Option 
-* If you choose to socket your OLED displays, you will need some female-female headers. The ones I prefer to use are linked in the **Optional Parts** section. 
+* If you choose to socket your OLED displays, you will need some male-male headers. The ones I prefer to use are linked in the **Optional Parts** section. 
 
 1. Insert the end with the small cone looking things into the socket that you soldered earlier. 
 2. Place your OLED display over the pins and solder them. Making sure there are no bridges and they are making a good connection. 
