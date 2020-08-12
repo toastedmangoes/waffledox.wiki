@@ -129,6 +129,25 @@ This is for the standard included headers that you've already soldered one end o
 2. Solder each position, making sure each one is making a good connection and there are no bridges.
 3. Use flush cutters to trim the pins sticking out of the top of the controller. 
 
+## Step 8: OLED displays (Optional) 
+These should sit level with your controller. 
+
+### Standard Included Headers
+1. Place the display over the OLED headers you soldered earlier.
+2. Keeping it as level as possible, solder the 4 pins, making sure they are all making a good connection and there are no bridges. 
+
+### Socketed Option 
+* If you choose to socket your OLED displays, you will need some female-female headers. The ones I prefer to use are linked in the **Optional Parts** section. 
+
+1. Insert the end with the small cone looking things into the socket that you soldered earlier. 
+2. Place your OLED display over the pins and solder them. Making sure there are no bridges and they are making a good connection. 
+
+## Step 9: Hotswap Sockets
+* These will be placed and soldered from the back of the PCB. 
+* There are 2 different position outline on the PCB, for MX style switches and Choc switches. They shouldn't be too hard to find :)
+
+1. Place the sockets in the designated positions based on your switches. 
+
 
 
 
