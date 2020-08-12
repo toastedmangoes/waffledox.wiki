@@ -98,7 +98,18 @@ These will be placed on the front side of the PCB and soldered from the back.
 
 1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
 
-## Step 6: Soldering The Controller
+## Step 6: Reset Switches and TRRS Jacks
+Both the components will be placed on the front and soldered from the back of the PCB.
+
+### TRRS Jacks 
+1. Place the jack in the proper holes (should line up and go in without trouble). 
+2. Solder each pin from the bottom. 
+* You can use some electrical tape or something similar to hold it in place and prevent you from burning yourself. 
+
+### Reset Switches
+1. Use a similar technique as the LED's and SMD diodes (if you went that route) but these components are not heat sensitive so a temperature of 320°C is fine. Tin one pad of and use tweezers to place the switch, once that one pad is soldered, apply solder the rest of them. 
+
+## Step 7: Soldering The Controller
 * Make sure you flash your controller before solder. If you're unsure how to, visit the **Firmware** section of this file. 
 * There is a specific orientation for this component. Your controller should be face down. Check to see if the labeled positions on the controller line up with what's labeled on the PCB.
 
