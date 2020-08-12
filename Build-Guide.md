@@ -21,4 +21,10 @@
 | SK6812 Mini LED | 20 | 
 | Controller & OLED Sockets | 56 Positions | 
 | OLED Female-Female Sockets | 8 Positions | 
+| Mill-Max Pins for controller | 48 Pins | 
+
+# Soldering
+The PCB is reversible but please **designate a Left and Right side** before soldering. 
+
+
 
