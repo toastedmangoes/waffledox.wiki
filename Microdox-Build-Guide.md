@@ -21,14 +21,15 @@
 | SK6812 Mini LED | 20 | 
 | Controller & OLED Sockets | 56 Positions | 
 | OLED Female-Female Sockets | 8 Positions | 
-| Mill-Max Pins for controller | 48 Pins | 
+| Mill-Max Pins for controller | 48 Pins |
+| Flux | Enough for LED's|  
 
 # Soldering
 The PCB is reversible so please **designate a Left and Right side** before soldering.
 
 I recommend using a fine tip soldering tip and a temperature of 320°C **for the majority of this project** 
 
-### Step 1: Diodes 
+## Step 1: Diodes 
 Diodes have polarity so **there is specific orientation.**
 Black bar points towards the square pad of the PCB. 
 
@@ -45,6 +46,30 @@ Black bar points towards the square pad of the PCB.
 2. Use tweezers to hold the diode in the **correct orientation**, reflow solder, and place diode down, making sure the solder has made a good connection with the metal pad on the diode. 
 3. Apply solder to the other end of the diode, again making sure it is a good connection. 
 4. Repeat for the rest of the diodes on the PCB. 
- 
+
+## Step 2: LED's (**Optional**)
+This component **has a specific orientation**.
+This component is also very heat sensitive. I recommend a **soldering iron temp of 260°C**. 
+
+Line the largest pad of the LED up with the pad that is outlined with a white box on the PCB.
+
+1. Apply flux to the pads where the LED will sit on the PCB. 
+2. Tin one of the pads with a small amount of solder. 
+3. Pick up the LED with tweezers. While reflowing the solder, set the led down in the correct orientation on the solder. Do not leave the iron near on the pad or the solder for more than ~ 2 seconds, as you risk burning the LED. 
+4. Leave the LED you just placed on the PCB (don't solder the other pads yet) and move onto the next LED with the same process we just did. 
+5. After completing all 6 LED's, go back solder the second pad of each LED. Repeat this process for each LED until they are all soldered. The main goal is to let them cool down before moving onto the next pad. 
+* If you can't get the LED's working, don't get discouraged as they are very tricky and hard for most people :)
+
+## Step 3: OLED Jumpers (Optional)
+This is done on the front of the PCB and **is necessary for the OLED displays to work**
+
+This is fairly simple to do but easy to forget so if you're planning on using OLED displays, make sure you do this step! 
+
+1. There are 4 pads near where your controller will go. All that needs to be done is bridge the two pads together with solder. 
+
+## Step 4: Controller headers/sockets 
+This step is rather straight forward, the most important thing is **there are no bridges between these pins**. 
+
+
 
 
