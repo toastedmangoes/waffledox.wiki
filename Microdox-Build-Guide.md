@@ -179,6 +179,7 @@ Follow this guide to get QMK toolbox setup: [https://qmk.fm/toolbox/](https://qm
 3. Make sure the MCU is set to "Atmega32u4" in the drop-down. 
 4. I recommend enabling "Auto-Flash" in the top menu bar as well. 
 5. Now, all that's left to do is put your keyboard into bootloader mode. Double press the reset switch and you should see a screen like this. 
+![Successful QMK Toolbox Flash](https://imgur.com/a/Z9IfYfm)
 
 
 
