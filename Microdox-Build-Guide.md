@@ -67,8 +67,40 @@ This is fairly simple to do but easy to forget so if you're planning on using OL
 
 1. There are 4 pads near where your controller will go. All that needs to be done is bridge the two pads together with solder. 
 
-## Step 4: Controller headers/sockets 
+## Step 4: Controller Headers/Sockets 
 This step is rather straight forward, the most important thing is **there are no bridges between these pins**. 
+
+### Mill-Max Controller Sockets
+These will be placed on the front side of the PCB and soldered from the back. 
+
+1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
+
+### Standard Included Headers 
+Put the shorter pins through the PCB (longer pins will be sticking out from the front). 
+These will be soldered from the back as well.
+
+1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
+* I recommend placing the controller on the front side pins while you solder from the back. This helps keep the pins nice and straight. But do not solder the controller yet. 
+
+## Step 5: OLED Header/Sockets (Optional)
+This step is only necessary if you are using OLED displays.
+This step is also very similar to the controller sockets, just fewer pins 
+You can use some electrical tape or something similar to keep the headers in place so you don't burn your fingers while soldering :)
+
+### Mill-Max Sockets
+These will be placed on the front side of the PCB and soldered from the back. 
+
+1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
+
+### Standard Included Headers 
+Put the shorter pins through the PCB (longer pins will be sticking out from the front). 
+These will be soldered from the back as well.
+
+1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
+
+
+
+
 
 
 
