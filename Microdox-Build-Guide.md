@@ -19,7 +19,7 @@
 |------|-------|
 | OLED Display | 2 | 
 | SK6812 Mini LED | 20 | 
-| Controller & OLED Sockets | 56 Positions | 
+| [Controller & OLED Sockets](https://www.digikey.com/product-detail/en/mill-max-manufacturing-corp/315-43-164-41-003000/ED4764-64-ND/1212143) | 56 Positions | 
 | OLED Female-Female Sockets | 8 Positions | 
 | Mill-Max Pins for controller | 48 Pins |
 | Flux | Enough for LED's|  
