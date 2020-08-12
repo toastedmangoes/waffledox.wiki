@@ -63,7 +63,7 @@ Line the largest pad of the LED up with the pad that is outlined with a white bo
 ## Step 3: OLED Jumpers (Optional)
 This is done on the front of the PCB and **is necessary for the OLED displays to work**
 
-This is fairly simple to do but easy to forget so if you're planning on using OLED displays, make sure you do this step! 
+* This is fairly simple to do but easy to forget so if you're planning on using OLED displays, make sure you do this step! 
 
 1. There are 4 pads near where your controller will go. All that needs to be done is bridge the two pads together with solder. 
 
@@ -76,27 +76,47 @@ These will be placed on the front side of the PCB and soldered from the back.
 1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
 
 ### Standard Included Headers 
-Put the shorter pins through the PCB (longer pins will be sticking out from the front). 
-These will be soldered from the back as well.
+* Put the shorter pins through the PCB (longer pins will be sticking out from the front). 
+* These will be soldered from the back as well.
 
 1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
 * I recommend placing the controller on the front side pins while you solder from the back. This helps keep the pins nice and straight. But do not solder the controller yet. 
 
 ## Step 5: OLED Header/Sockets (Optional)
-This step is only necessary if you are using OLED displays.
-This step is also very similar to the controller sockets, just fewer pins 
-You can use some electrical tape or something similar to keep the headers in place so you don't burn your fingers while soldering :)
+* This step is only necessary if you are using OLED displays.
+* This step is also very similar to the controller sockets, just fewer pins 
+* You can use some electrical tape or something similar to keep the headers in place so you don't burn your fingers while soldering :)
 
 ### Mill-Max Sockets
-These will be placed on the front side of the PCB and soldered from the back. 
+* These will be placed on the front side of the PCB and soldered from the back. 
 
 1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
 
 ### Standard Included Headers 
-Put the shorter pins through the PCB (longer pins will be sticking out from the front). 
-These will be soldered from the back as well.
+* Put the shorter pins through the PCB (longer pins will be sticking out from the front). 
+* These will be soldered from the back as well.
 
 1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
+
+## Step 6: Soldering The Controller
+* Make sure you flash your controller before solder. If you're unsure how to, visit the **Firmware** section of this file. 
+There is a specific orientation for this component. Your controller should be face down. Check to see if the labeled positions on the controller line up with what's labeled on the PCB.
+
+### Mill-Max Socketing Option 
+This is for if you are choosing to socket your controller. This is where the diode legs that you clipped earlier may come in handy. 
+
+1. Place some electrical tape or something similar (I like to use painters tape) over each row of sockets. This is to prevent any solder flowing into the socket holes. 
+2. Insert your diode legs or specific Mill-Max pins into each hole. This may take some force which I recommend not using your fingers, these things are sharp. Use some pliers to gently insert each pin/leg, but be careful not to bend them. 
+3. Place your controller over the pins/legs **facing down**. It is important that all the micro components on the controller are facing down. Another check: **The GND & RST positions on the controller should be matching up with GND & RST written on the PCB**. 
+4. If you used the spare diode legs, clip them with flush cutters so they are about flush with the top of the controller. 
+5. Solder each pin, making sure there are no bridges and they are making a good connection. 
+
+### Standard Included Headers 
+This is for the standard included headers that you've already soldered one end of through the PCB. 
+
+1. Place your controller in the correct orientation (face down). 
+2. Solder each position, making sure each one is making a good connection and there are no bridges.
+3. Use flush cutters to trim the pins sticking out of the top of the controller. 
 
 
 
