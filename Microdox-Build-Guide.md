@@ -154,6 +154,8 @@ These should sit level with your controller.
 * The hard work is finished! Now to screw together your case and pop in your switches. Check for any bent pins on your switches before putting them in. 
 
 # Firmware 
+
+## CLI (More Advanced)
 * If you chose to use OLEDs, you will need to flash with the QMK CLI (command line interface). This guide will help you get your environment and firmware setup: [https://beta.docs.qmk.fm/tutorial/newbs_getting_started](https://beta.docs.qmk.fm/tutorial/newbs_getting_started)
 
 Once that is set up, this command will compile & flash the firmware to your controller, you will just need to reset the keyboard which can be done by double-pressing the reset switch. 
@@ -161,7 +163,22 @@ Once that is set up, this command will compile & flash the firmware to your cont
 `make boardsource/microdox:cole:avrdude/dfu` 
 
 
-Use `avrdude` for Pro Micro controller and `dfu` for Elite-C controllers. 
+* Use `avrdude` for Pro Micro controller and `dfu` for Elite-C controllers. 
+
+## Toolbox & Configurator (Good for Beginners)
+* This route will **not** enable OLED displays. 
+
+Use QMK Configurator to build you keymap: [https://config.qmk.fm/#/](https://config.qmk.fm/#/)
+* Once you are happy with your keymap, click "Compile", wait until that finishes, then click the green "Firmware" button to download the hex file. 
+
+Follow this guide to get QMK toolbox setup: [https://qmk.fm/toolbox/](https://qmk.fm/toolbox/)
+
+### Flashing With Toolbox
+1. Open QMK Toolbox and make sure you have the drivers installed (described on the Toolbox setup page linked above).
+2. Click the "open" button in the top bar and navigate to your hex file (most likely in your "Downloads" folder).
+3. Make sure the MCU is set to "Atmega32u4" in the drop-down. 
+4. I recommend enabling "Auto-Flash" in the top menu bar as well. 
+5. Now, all that's left to do is put your keyboard into bootloader mode. Double press the reset switch and you should see a screen like this. 
 
 
 
