@@ -9,6 +9,16 @@
 | TRRS Jack | 2 | 
 | TRRS Cable | 2 | 
 | Reset Switch | 2 | 
+| MX or Choc Hotswap Sockets | 36 | 
 | MX or Choc Switches | 36 | 
-| MX or Choc Keycaps | 36 | 
+| MX or Choc Keycaps | 36 |
+| Screws & Standoffs | --- |  
+
+### Optional 
+| Item | Count | 
+|------|-------|
+| OLED Display | 2 | 
+| SK6812 Mini LED | 20 | 
+| Controller & OLED Sockets | 56 Positions | 
+| OLED Female-Female Sockets | 8 Positions | 
 
