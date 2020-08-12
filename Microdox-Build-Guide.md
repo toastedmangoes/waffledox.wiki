@@ -146,7 +146,9 @@ These should sit level with your controller.
 * These will be placed and soldered from the back of the PCB. 
 * There are 2 different position outline on the PCB, for MX style switches and Choc switches. They shouldn't be too hard to find :)
 
-1. Place the sockets in the designated positions based on your switches. 
+1. Place the sockets in the designated positions based on your switches.
+2. Apply solder to the small metal pads on each side. Make sure it flows between the two metal contacts. 
+* It is common for these not to make a good connection, so if a key doesn't work when testing, this is the first thing I would check. 
 
 
 
