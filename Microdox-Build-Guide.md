@@ -161,7 +161,7 @@ Once that is set up, this command will compile & flash the firmware to your cont
 `make boardsource/microdox:cole:avrdude/dfu` 
 
 
-
+Use `avrdude` for Pro Micro controller and `dfu` for Elite-C controllers. 
 
 
 
