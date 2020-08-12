@@ -150,6 +150,12 @@ These should sit level with your controller.
 2. Apply solder to the small metal pads on each side. Make sure it flows between the two metal contacts. 
 * It is common for these not to make a good connection, so if a key doesn't work when testing, this is the first thing I would check. 
 
+# Case & Switch Assembly 
+* The hard work is finished! Now to screw together your case and pop in your switches. Check for any bent pins on your switches before putting them in. 
+
+# Firmware 
+* If you chose to use OLEDs, you will need to flash with the QMK CLI (command line interface). This guide will help you get your environment and firmware setup: 
+
 
 
 
