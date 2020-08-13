@@ -37,7 +37,7 @@ Black bar points towards the square pad of the PCB.
 1. Bend diodes to line up with holes.
 2. Insert diodes into **back of PCB** and bend outwards from the front to keep them in place.
 3. Solder each end of the diodes **from the front of the PCB.** 
-4. Use flush cutter to trim the legs of the diodes. Keep these legs as you may want to use them as pins if you choose to socket your controller. 
+4. Use flush cutters to trim the legs of the diodes. Keep these legs as you may want to use them as pins if you choose to socket your controller. 
 * I like to do the diodes in rows of 5. i.e. insert 5, solder, trim the legs, repeat for the rest of the rows.
 
 ### SMD Diodes
@@ -110,7 +110,7 @@ Both the components will be placed on the front and soldered from the back of th
 1. Use a similar technique as the LED's and SMD diodes (if you went that route) but these components are not heat sensitive so a temperature of 320°C is fine. Tin one pad of and use tweezers to place the switch, once that one pad is soldered, apply solder the rest of them. 
 
 ## Step 7: Soldering The Controller
-* Make sure you flash your controller before solder. If you're unsure how to, visit the **Firmware** section of this file. 
+* Make sure you flash your controller before solder. If you're unsure how to, visit the **[Firmware ](https://github.com/toastedmangoes/waffledox/wiki/Microdox-Build-Guide#firmware)** section of this file. 
 * There is a specific orientation for this component. Your controller should be face down. Check to see if the labeled positions on the controller line up with what's labeled on the PCB.
 
 ### Mill-Max Socketing Option 
@@ -129,6 +129,8 @@ This is for the standard included headers that you've already soldered one end o
 2. Solder each position, making sure each one is making a good connection and there are no bridges.
 3. Use flush cutters to trim the pins sticking out of the top of the controller. 
 
+## Now is a good time to test your keyboard. Use some tweezers or a bent paper clip in order to touch the two pads where the hotswap sockets go to simulate a keypress. If everything is working properly, it should send keypresses to your computer! You can use this to test it: [QMK Keyboard Tester ](https://config.qmk.fm/#/test)
+
 ## Step 8: OLED displays (Optional) 
 These should sit level with your controller. 
 
@@ -137,7 +139,7 @@ These should sit level with your controller.
 2. Keeping it as level as possible, solder the 4 pins, making sure they are all making a good connection and there are no bridges. 
 
 ### Socketed Option 
-* If you choose to socket your OLED displays, you will need some male-male headers. The ones I prefer to use are linked in the **Optional Parts** section. 
+* If you choose to socket your OLED displays, you will need some male-male headers. The ones I prefer to use are linked in the **[Optional Parts ](https://github.com/toastedmangoes/waffledox/wiki/Microdox-Build-Guide#optional)** section. 
 
 1. Insert the end with the small cone looking things into the socket that you soldered earlier. 
 2. Place your OLED display over the pins and solder them. Making sure there are no bridges and they are making a good connection. 
