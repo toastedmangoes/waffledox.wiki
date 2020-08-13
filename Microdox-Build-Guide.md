@@ -111,7 +111,7 @@ Both the components will be placed on the front and soldered from the back of th
 
 ## Step 7: Soldering The Controller
 * Make sure you flash your controller before solder. If you're unsure how to, visit the **[Firmware ](https://github.com/toastedmangoes/waffledox/wiki/Microdox-Build-Guide#firmware)** section of this file. 
-* There is a specific orientation for this component. Your controller should be face down. Check to see if the labeled positions on the controller line up with what's labeled on the PCB.
+* There is a specific orientation for this component. ** Left-hand controller should be face up meaning you can see the components**. ** Right-hand controller should be face down meaning the top is a smooth surface and there are no components visible**. Check to see if the labeled positions on the controller line up with what's labeled on the PCB.
 
 ### Mill-Max Socketing Option 
 This is for if you are choosing to socket your controller. This is where the diode legs that you clipped earlier may come in handy. 
