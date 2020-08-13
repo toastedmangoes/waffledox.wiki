@@ -111,21 +111,21 @@ Both the components will be placed on the front and soldered from the back of th
 
 ## Step 7: Soldering The Controller
 * Make sure you flash your controller before solder. If you're unsure how to, visit the **[Firmware ](https://github.com/toastedmangoes/waffledox/wiki/Microdox-Build-Guide#firmware)** section of this file. 
-* There is a specific orientation for this component. ** Left-hand controller should be face up meaning you can see the components**. ** Right-hand controller should be face down meaning the top is a smooth surface and there are no components visible**. Check to see if the labeled positions on the controller line up with what's labeled on the PCB.
+* There is a specific orientation for this component. **Left-hand controller should be face up meaning you can see the components**. **Right-hand controller should be face down meaning the top is a smooth surface and there are no components visible**. Check to see if the labeled positions on the controller line up with what's labeled on the PCB.
 
 ### Mill-Max Socketing Option 
 This is for if you are choosing to socket your controller. This is where the diode legs that you clipped earlier may come in handy. 
 
 1. Place some electrical tape or something similar (I like to use painters tape) over each row of sockets. This is to prevent any solder flowing into the socket holes. 
 2. Insert your diode legs or specific Mill-Max pins into each hole. This may take some force which I recommend not using your fingers, these things are sharp. Use some pliers to gently insert each pin/leg, but be careful not to bend them. 
-3. Place your controller over the pins/legs **facing down**. It is important that all the micro components on the controller are facing down. Another check: **The GND & RST positions on the controller should be matching up with GND & RST written on the PCB**. 
+3. Place your controller over the pins/legs **in the correct orientation**. It is important that it is oriented properly, otherwise your keyboard will not work. (refer to the beginning of step 7 if you are unsure of the orientation.) Another check: **The GND & RST positions on the controller should be matching up with GND & RST written on the PCB**. 
 4. If you used the spare diode legs, clip them with flush cutters so they are about flush with the top of the controller. 
 5. Solder each pin, making sure there are no bridges and they are making a good connection. 
 
 ### Standard Included Headers 
 This is for the standard included headers that you've already soldered one end of through the PCB. 
 
-1. Place your controller in the correct orientation (face down). 
+1. Place your controller in the correct orientation (refer to the beginning of step 7 if you are unsure of the orientation.)
 2. Solder each position, making sure each one is making a good connection and there are no bridges.
 3. Use flush cutters to trim the pins sticking out of the top of the controller. 
 
