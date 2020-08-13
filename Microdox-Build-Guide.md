@@ -129,7 +129,8 @@ This is for the standard included headers that you've already soldered one end o
 2. Solder each position, making sure each one is making a good connection and there are no bridges.
 3. Use flush cutters to trim the pins sticking out of the top of the controller. 
 
-## Now is a good time to test your keyboard. Use some tweezers or a bent paper clip in order to touch the two pads where the hotswap sockets go to simulate a keypress. If everything is working properly, it should send keypresses to your computer! You can use this to test it: [QMK Keyboard Tester ](https://config.qmk.fm/#/test)
+## Now is a good time to test your keyboard. 
+Use some tweezers or a bent paper clip in order to touch the two pads where the hotswap sockets go to simulate a keypress. If everything is working properly, it should send keypresses to your computer! You can use this to test it: [QMK Keyboard Tester ](https://config.qmk.fm/#/test)
 
 ## Step 8: OLED displays (Optional) 
 These should sit level with your controller. 
