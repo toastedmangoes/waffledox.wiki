@@ -83,11 +83,15 @@ This step is rather straight forward, the most important thing is **there are no
 
 ### Mill-Max Controller Sockets
 These will be placed on the front side of the PCB and soldered from the back. 
+![Sockets In Place](https://github.com/toastedmangoes/waffledox/blob/master/images/controller_socket.jpg)
 
 1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
+![Soldered Controller Sockets ](https://github.com/toastedmangoes/waffledox/blob/master/images/controller_backside.jpg)
 
 ### Standard Included Headers 
-* Put the shorter pins through the PCB (longer pins will be sticking out from the front). 
+* Put the shorter pins through the PCB (longer pins will be sticking out from the front).
+![Included Headers ](https://github.com/toastedmangoes/waffledox/blob/master/images/included_headers.jpg)
+ 
 * These will be soldered from the back as well.
 
 1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
@@ -110,7 +114,8 @@ These will be placed on the front side of the PCB and soldered from the back.
 1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
 
 ## Step 6: Reset Switches and TRRS Jacks
-Both the components will be placed on the front and soldered from the back of the PCB.
+Both the components will be placed on the of the PCB.
+![Reset & TRRS ](https://github.com/toastedmangoes/waffledox/blob/master/images/trrs_reset.jpg)
 
 ### TRRS Jacks 
 1. Place the jack in the proper holes (should line up and go in without trouble). 
@@ -128,10 +133,15 @@ Both the components will be placed on the front and soldered from the back of th
 This is for if you are choosing to socket your controller. This is where the diode legs that you clipped earlier may come in handy. 
 
 1. Place some electrical tape or something similar (I like to use painters tape) over each row of sockets. This is to prevent any solder flowing into the socket holes. 
+![Tape Over Sockets ](https://github.com/toastedmangoes/waffledox/blob/master/images/controller_tape.jpg)
+
 2. Insert your diode legs or specific Mill-Max pins into each hole. This may take some force which I recommend not using your fingers, these things are sharp. Use some pliers to gently insert each pin/leg, but be careful not to bend them. 
+![Pins In Sockets](https://github.com/toastedmangoes/waffledox/blob/master/images/controller_pins.jpg)
+
 3. Place your controller over the pins/legs **in the correct orientation**. It is important that it is oriented properly, otherwise your keyboard will not work. (refer to the beginning of step 7 if you are unsure of the orientation.) Another check: **The GND & RST positions on the controller should be matching up with GND & RST written on the PCB**. 
 4. If you used the spare diode legs, clip them with flush cutters so they are about flush with the top of the controller. 
 5. Solder each pin, making sure there are no bridges and they are making a good connection. 
+![Left-Hand Controller](https://github.com/toastedmangoes/waffledox/blob/master/images/left_pro_micro.jpg)
 
 ### Standard Included Headers 
 This is for the standard included headers that you've already soldered one end of through the PCB. 
@@ -161,11 +171,15 @@ These should sit level with your controller.
 * There are 2 different position outline on the PCB, for MX style switches and Choc switches. They shouldn't be too hard to find :)
 
 1. Place the sockets in the designated positions based on your switches.
-2. Apply solder to the small metal pads on each side. Make sure it flows between the two metal contacts. 
+2. Apply solder to the small metal pads on each side. Make sure it flows between the two metal contacts.
+![Finished Hotswap Sockets](https://github.com/toastedmangoes/waffledox/blob/master/images/finished_hotswap.jpg)
+ 
 * It is common for these not to make a good connection, so if a key doesn't work when testing, this is the first thing I would check. 
 
 ## Case & Switch Assembly 
 * The hard work is finished! Now to screw together your case and pop in your switches. Check for any bent pins on your switches before putting them in. 
+![Switches In](https://github.com/toastedmangoes/waffledox/blob/master/images/finished_switches.jpg)
+![Finished Keycaps](https://github.com/toastedmangoes/waffledox/blob/master/images/finished_keycaps.jpg)
 
 # Firmware 
 
