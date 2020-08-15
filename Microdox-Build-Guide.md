@@ -26,6 +26,7 @@
 
 # Soldering
 The PCB is reversible so please **designate a Left and Right side** before soldering.
+![Left & Right ](https://github.com/toastedmangoes/waffledox/blob/master/images/left_right.jpg)
 
 I recommend using a fine tip soldering tip and a temperature of 320°C **for the majority of this project** 
 
@@ -35,23 +36,32 @@ Black bar points towards the square pad of the PCB.
 
 ### Through Hole Diodes 
 1. Bend diodes to line up with holes.
+![Diode Bend](https://github.com/toastedmangoes/waffledox/blob/master/images/tht_diode_bend.jpg)
+
 2. Insert diodes into **back of PCB** and bend outwards from the front to keep them in place.
+![Back PCB Bend ](https://github.com/toastedmangoes/waffledox/blob/master/images/tht_diode.jpg)
+
 3. Solder each end of the diodes **from the front of the PCB.** 
 4. Use flush cutters to trim the legs of the diodes. Keep these legs as you may want to use them as pins if you choose to socket your controller. 
 * I like to do the diodes in rows of 5. i.e. insert 5, solder, trim the legs, repeat for the rest of the rows.
+
 
 ### SMD Diodes
 * These will be placed and soldered on the **back side of the PCB** 
 1. Tin one side of the diode pads with a small amount of solder. 
 2. Use tweezers to hold the diode in the **correct orientation**, reflow solder, and place diode down, making sure the solder has made a good connection with the metal pad on the diode. 
 3. Apply solder to the other end of the diode, again making sure it is a good connection. 
-4. Repeat for the rest of the diodes on the PCB. 
+4. Repeat for the rest of the diodes on the PCB.
+![Completed SMD Diode](https://github.com/toastedmangoes/waffledox/blob/master/images/smd_diode.jpg)
+ 
 
 ## Step 2: LED's (**Optional**)
 This component **has a specific orientation**.
 This component is also very heat sensitive. I recommend a **soldering iron temp of 260°C**. 
 
 Line the largest pad of the LED up with the pad that is outlined with a white box on the PCB.
+![SK6812 Mini](https://github.com/toastedmangoes/waffledox/blob/master/images/sk6812.jpg)
+![LED Pad](https://github.com/toastedmangoes/waffledox/blob/master/images/led_pad.jpg)
 
 1. Apply flux to the pads where the LED will sit on the PCB. 
 2. Tin one of the pads with a small amount of solder. 
@@ -66,6 +76,7 @@ This is done on the front of the PCB and **is necessary for the OLED displays to
 * This is fairly simple to do but easy to forget so if you're planning on using OLED displays, make sure you do this step! 
 
 1. There are 4 pads near where your controller will go. All that needs to be done is bridge the two pads together with solder. 
+![OLED Jumpers ](https://github.com/toastedmangoes/waffledox/blob/master/images/oled_jumpers.jpg)
 
 ## Step 4: Controller Headers/Sockets 
 This step is rather straight forward, the most important thing is **there are no bridges between these pins**. 
