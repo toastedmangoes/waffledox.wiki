@@ -70,6 +70,10 @@ Line the largest pad of the LED up with the pad that is outlined with a white bo
 5. After completing all 6 LED's, go back solder the second pad of each LED. Repeat this process for each LED until they are all soldered. The main goal is to let them cool down before moving onto the next pad. 
 * If you can't get the LED's working, don't get discouraged as they are very tricky and hard for most people :)
 
+Here is what your LED's should look like once finished: 
+![Finished LED's](https://github.com/toastedmangoes/waffledox/blob/master/images/finished_leds.jpg)
+* Default color should be red, meaning there is no data loss. 
+
 ## Step 3: OLED Jumpers (Optional)
 This is done on the front of the PCB and **is necessary for the OLED displays to work**
 
