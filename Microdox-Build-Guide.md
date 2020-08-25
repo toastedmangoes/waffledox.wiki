@@ -118,7 +118,7 @@ These will be placed on the front side of the PCB and soldered from the back.
 1. Fill each position with solder, making sure that the solder flows well and makes a good connection on every one.
 
 ## Step 6: Reset Switches and TRRS Jacks
-Both the components will be placed on the of the PCB.
+Both the components will be placed on the front of the PCB.
 ![Reset & TRRS ](https://github.com/toastedmangoes/waffledox/blob/master/images/trrs_reset.jpg)
 
 ### TRRS Jacks 
